@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Subashree S | Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f6f8;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: #0d47a1;
+        padding: 15px;
+        z-index: 1000;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 20px;
+    }
+
+    nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover {
+        text-decoration: underline;
+    }
+
+    /* SECTIONS */
+    section {
+        padding: 100px 60px;
+        min-height: 100vh;
+    }
+
+    /* HOME */
+    #home {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background: linear-gradient(to right, #e3f2fd, #bbdefb);
+        padding-top: 140px;
+    }
+
+    .home-text {
+        max-width: 500px;
+    }
+
+    .home-text h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+        color: #0d47a1;
+    }
+
+    .home-text h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .home-text p {
+        font-size: 18px;
+    }
+
+    .profile-pic img {
+        width: 260px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* ABOUT */
+    #about {
+        background: #ffffff;
+    }
+
+    #about h2,
+    #skills h2,
+    #projects h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 32px;
+        color: #0d47a1;
+    }
+
+    .about-content {
+        max-width: 900px;
+        margin: auto;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    /* SKILLS */
+    #skills {
+        background: #e3f2fd;
+    }
+
+    .skills-list {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .skill {
+        background: #0d47a1;
+        color: white;
+        padding: 15px 25px;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+
+    /* PROJECTS */
+    #projects {
+        background: #ffffff;
+    }
+
+    .project-box {
+        max-width: 800px;
+        margin: auto;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    footer {
+        background: #0d47a1;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+    </ul>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home">
+    <div class="home-text">
+        <h1>Subashree S</h1>
+        <h2>Web Developer</h2>
+        <p>
+            I am a passionate web developer skilled in building
+            responsive and interactive web applications using
+            modern web technologies.
+        </p>
+    </div>
+
+    <div class="profile-pic">
+        <img src="profile.jpg" alt="Subashree S">
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <p>
+            I am Subashree S, currently pursuing my engineering studies
+            at <strong>VSB College of Engineering Technical Campus, Udumalpet</strong>.
+            I have a strong interest in web development and enjoy creating
+            visually appealing and user-friendly websites.
+        </p>
+        <br>
+        <p>
+            My academic journey has helped me gain hands-on experience
+            in HTML, CSS, JavaScript, and basic backend concepts.
+            I am eager to learn new technologies and grow as a professional web developer.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Basic Java</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-box">
+        <p><strong>• Responsive Landing Page</strong></p>
+        <p><strong>• Stopwatch Web Application</strong></p>
+        <p><strong>• Tic Tac Toe Game</strong></p>
+        <p>
+            These projects demonstrate my understanding of
+            front-end development and JavaScript interactivity.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Subashree S | VSB College of Engineering Technical Campus, Udumalpet
+</footer>
+
+</body>
+</html>
